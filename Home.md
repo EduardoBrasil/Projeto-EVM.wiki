@@ -20,14 +20,19 @@ O aplicativo é necessário porque transforma o EVM em algo prático e automáti
 ### Configuração de Squad (pré-condição)
 
 Adicione membros com cargo, função, salário base, valor/hora
+
 O app calcula o custo total da squad automaticamente
+
 Tabela exibe todos os membros
+
 Necessário configurar pelo menos 1 membro para avançar
 
 ### Planejamento de Sprints
 
 Predefina pontos por release, pontos por sprint, total de sprints
+
 BAC é calculado automaticamente (custo squad ÷ pontos release)
+
 Sprint vigente é rastreada automaticamente
 
 ### Registro de Sprints
@@ -40,13 +45,21 @@ Pontos adicionados (scope)
 Custo real (AC)
 
 Cálculo instantâneo de:
-**PV ** (Planned Value)
-**EV ** (Earned Value)
+
+**PV** (Planned Value)
+
+**EV** (Earned Value)
+
 **AC** (Actual Cost)
+
 **CV** (Cost Variance)
+
 **SV** (Schedule Variance)
-**CPI ** (Cost Performance Index)
+
+**CPI** (Cost Performance Index)
+
 **SPI** (Schedule Performance Index)
+
 **Status** (OK ou Atenção)
 
 Visualização de Resultados
@@ -63,8 +76,6 @@ Integração automática com ferramentas de gestão (Jira, Azure DevOps, etc.)
 Controle de folha de pagamento
 
 📊 Indicadores de Sucesso
-
-***
 
 Cálculo automático de BAC, PV, EV e AC
 
