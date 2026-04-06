@@ -7,6 +7,7 @@ Esta wiki consolida a visao de produto, o backlog, a arquitetura e o guia operac
 ## Navegacao
 
 - [Home](Home)
+- [Lean Inception](Lean-Inception)
 - [Product Backlog](Product-Backlog)
 - [Documento de Arquitetura](Documento-de-Arquitetura)
 - [Guia de Uso e Prototipos](Guia-de-Uso-e-Prototipos)
@@ -158,6 +159,7 @@ Entregar uma aplicacao web que permita configurar squads, planejar releases, reg
 
 ## Leitura recomendada
 
+- Para alinhamento de produto e MVP: [Lean Inception](Lean-Inception)
 - Para detalhamento de backlog: [Product Backlog](Product-Backlog)
 - Para visao tecnica: [Documento de Arquitetura](Documento-de-Arquitetura)
 - Para onboarding e navegacao: [Guia de Uso e Prototipos](Guia-de-Uso-e-Prototipos)
