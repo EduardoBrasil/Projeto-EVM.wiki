@@ -43,7 +43,7 @@ flowchart LR
 
 Rotas: `/login` e `/register`
 
-<img width="1750" height="720" alt="image" src="https://github.com/user-attachments/assets/f842be27-6ea4-4d36-87e2-c63ae295ea60" />
+<img width="1950" height="720" alt="image" src="https://github.com/user-attachments/assets/f842be27-6ea4-4d36-87e2-c63ae295ea60" />
 
 Objetivo:
 
@@ -54,7 +54,7 @@ Objetivo:
 
 Rota: `/upload`
 
-<img width="1750" height="920" alt="image" src="https://github.com/user-attachments/assets/97178c7b-dcd6-44f1-b081-e2e42492a112" />
+<img width="1750" height="720" alt="image" src="https://github.com/user-attachments/assets/97178c7b-dcd6-44f1-b081-e2e42492a112" />
 
 Objetivo:
 
